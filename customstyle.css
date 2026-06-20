@@ -1,0 +1,127 @@
+/* --- Global Configuration Defaults --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #eef4f8; /* Custom background color */
+    font-family: -apple-system, sans-serif; /* Custom font family */
+    color: #4a5568; /* Custom font color */
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Main centralized canvas wrapper framework */
+.card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 4px;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    color: #1a202c;
+}
+
+h2 {
+    color: #007bff; /* Layout header identifier color mapping */
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
+
+/* Anchor Navigation Menu Formatting */
+.nav-bar {
+    background-color: #f7fafc;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 0 4px;
+    border: 1px solid #a0aec0;
+    border-radius: 4px;
+    color: #4a5568;
+    text-decoration: none;
+    background: #ffffff;
+}
+
+/* --- Requirements: 3 Positioned/Styled Div Layout Sections --- */
+.box-div-1, .box-div-2, .box-div-3 {
+    margin-bottom: 40px;
+    padding: 10px 0;
+}
+
+/* Simple Flex Box Image/Video Symmetrical Content Alignments */
+.grid {
+    display: flex;
+    gap: 20px;
+}
+
+.grid img, .grid > div {
+    flex: 1;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.grid img {
+    height: 480px;
+    object-fit: cover;
+}
+
+/* Simple Responsive Aspect-Ratio Video Scaling Boxes */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Tableau Live Object Canvas Dimension Boundaries */
+.tableau {
+    width: 100%;
+    height: 600px;
+    border: none;
+}
+
+/* --- Fixed Position Back-To-Top Button Component --- */
+.top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
